@@ -1,9 +1,91 @@
-table, tr, td {
-  border: 1px solid black;
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
 }
-
-table {
-  border-collapse: collapse;
-  width: 200px;
-  margin: auto;
+ 
+header {
+    border-bottom: 2px solid #333;
+    margin-bottom: 20px;
+}
+ 
+main {
+    display: flex;
+    gap: 40px;
+}
+ 
+.form-section {
+    min-width: 280px;
+}
+ 
+.form-section label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+ 
+.form-section input {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    box-sizing: border-box;
+}
+ 
+.price-list {
+    margin: 10px 0;
+}
+ 
+.btn-row {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+ 
+button {
+    padding: 8px 14px;
+    cursor: pointer;
+}
+ 
+.error-area {
+    color: red;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+ 
+.hidden { display: none; }
+ 
+.output-section {
+    flex: 1;
+}
+ 
+.receipt-box, .summary-box {
+    margin-bottom: 20px;
+}
+ 
+table, td, th {
+    border: 1px solid #999;
+    border-collapse: collapse;
+}
+ 
+td, th {
+    padding: 6px 12px;
+}
+ 
+th {
+    background: #f0f0f0;
+    text-align: left;
+}
+ 
+td:last-child {
+    text-align: right;
+}
+ 
+.total-row td {
+    font-weight: bold;
+}
+ 
+p.placeholder-text {
+    color: #888;
+    font-style: italic;
 }
