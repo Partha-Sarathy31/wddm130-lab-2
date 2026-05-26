@@ -3,24 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css"/>
-    <script src="js/script.js"></script>
+    <title>Lab-02 Ticket Booth</title>
+    <link rel="stylesheet" href="css/styles.css"/>
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
     <header>
-        <h1> Lab-02 </h1>
+        <h1>Lab-02 - Ticket Booth</h1>
     </header>
-    <main >
-        <p>REG Ticket: $12.50</p>
-        <p>STU Ticket: $9.00</p>
-        <p>VIP Ticket: $25.00</p>
-        
-        <input type="button" value="But Tickets" onclick="calculate()"/>
-    </main>
-    <aside id="recptArea">
 
-    </aside>
+    <main>
+        <section class="form-section">
+            <h2>New Purchase</h2>
+
+            <div class="price-list">
+                <p>REG Ticket: $12.50</p>
+                <p>STU Ticket: $9.00</p>
+                <p>VIP Ticket: $25.00</p>
+            </div>
+
+            <label for="ticketType">Ticket Type (REG / STU / VIP):</label>
+            <input type="text" id="ticketType" placeholder="REG, STU, or VIP" maxlength="3"/>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" placeholder="e.g. 2" min="1"/>
+
+            <label for="promoCode">Promo Code (optional):</label>
+            <input type="text" id="promoCode" placeholder="e.g. SAVE5" maxlength="10"/>
+
+            <div id="errorArea" class="error-area hidden"></div>
+
+            <div class="btn-row">
+                <button onclick="addPurchase()">Add Purchase</button>
+                <button onclick="showSummary()">Complete Purcahse</button>
+            </div>
+        </section>
+
+        <section class="output-section">
+            <div class="receipt-box">
+                <h2>Receipt</h2>
+                <div id="receiptArea">
+                    <p class="placeholder-text">Your receipt will appear here.</p>
+                </div>
+            </div>
+
+            <div class="summary-box">
+                <h2>Summary</h2>
+                <div id="summaryArea">
+                    <p class="placeholder-text">Press Finish / Summary to see totals.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
 </body>
 </html>
